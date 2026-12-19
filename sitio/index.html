@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITEnglish</title>
+<meta name="description" content="Práctica de inglés técnico de software con juegos. Trabajo de grado de Joan Sebastián Díaz Ocampo, Universidad del Valle.">
+<link rel="icon" href="icono.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="ancho">
+  <h1>ITEnglish</h1>
+  <p class="bajada">Inglés técnico para estudiantes de Ingeniería de Sistemas: vocabulario, escucha, escritura y habla.</p>
+  <p class="credito">Trabajo de grado de <strong>Joan Sebastián Díaz Ocampo</strong>, Universidad del Valle, sede Tuluá, 2021. Dirigido por Carlos Andrés Delgado Saavedra.</p>
+</div></header>
+<main class="ancho">
+<div lang="en">
+  <nav class="fila" aria-label="Sections"><button type="button" data-vista="topics">Topics</button><button type="button" data-vista="hangman">Hangman</button><span id="monedas"></span></nav>
+  <section id="topics" aria-labelledby="t1" hidden>
+    <h2 id="t1">Choose a topic</h2>
+    <p><label>Topic <select id="tema"></select></label></p>
+    <div id="menu"><div id="actividades"></div>
+      <p class="suave">You have five lives in each activity and win ten coins for each correct answer. If you lose all your lives, you win no coins.</p>
+      <p class="fila"><button type="button" id="borrar">Delete my progress</button><span id="borrado" role="status"></span></p></div>
+    <div id="panel" class="caja" hidden></div>
+  </section>
+  <section id="hangman" aria-labelledby="t2" hidden>
+    <h2 id="t2">Hangman</h2>
+    <p>Guess the word from its meaning. You can also type with the keyboard.</p>
+    <div id="juego" class="caja"></div>
+  </section>
+  </div>
+</main>
+<footer><div class="ancho">
+  <p>Las palabras, los temas y las reglas son del trabajo de grado. Las definiciones y las oraciones se escribieron para esta página. Los ejercicios están solo en inglés, como en la aplicación original.</p>
+  <p><a href="https://github.com/cardel-trabajos-de-grado/C17-TGAppPro">Código original</a> · <a href="https://github.com/cardel-trabajos-de-grado/C17-itenglish-web">Código de esta página</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
