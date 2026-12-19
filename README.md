@@ -26,7 +26,7 @@ Los ejercicios están solo en inglés, como en la aplicación original.
 
 ## De dónde sale el contenido
 
-Las palabras y su reparto en grupos son del código original. Los nombres de los temas son los de la tabla 4 del documento, y cada grupo lleva el que mejor lo describe. Las cinco vidas, los treinta segundos y las diez monedas por acierto también son del original.
+Las palabras y su reparto en grupos son del código original. `market driven` no tenía grupo y se puso en el de ingeniería de requisitos. Los nombres de los temas son los de la tabla 4 del documento, y cada grupo lleva el que mejor lo describe. Las cinco vidas, los treinta segundos y las diez monedas por acierto también son del original.
 
 **Las definiciones y las oraciones se escribieron para esta página.** Las preguntas del original estaban en su base de datos, que el repositorio no incluye. Varias definiciones del ahorcado correspondían a otra palabra, entre ellas las de las dos leyes del cambio del software, así que se escribieron de nuevo.
 
